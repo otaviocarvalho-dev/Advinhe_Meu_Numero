@@ -655,7 +655,93 @@ h1, h2, h3, h4, p {
 
 
 @media (max-width: 1220px) {
-    
+    #container_principal {
+        width: 821px;
+    }
+
+    #interface {
+        width: 821px;
+    }
+
+    .titulo_principal {
+        font-size: 4.17rem;
+        letter-spacing: 6px;
+
+        -webkit-text-stroke: 3px #0046c9;
+    }
+
+    .input_nome_jogador {
+        width: 575px;
+    }
+
+    #titulo_advinhe_meu span {
+        font-size: 2.09rem;
+
+        position: relative;
+        right: 13px;
+
+        -webkit-text-stroke: 2px #0046c9;
+    }
+
+    #titulo_numero {
+        position: relative;
+        left: 133px;
+    }
+
+    .por_OtavioCarvalho {
+        font-size: 1.39rem;
+        
+        position: relative;
+        left: 32px;
+    }
+
+    .h3_Nome_Jogador {
+        font-size: 2.09rem;
+    }
+
+    .mensagem_principal {
+        font-size: 2.09rem;
+    }
+
+    .botao_confirmar {
+        font-size: 2.09rem;
+    }
+
+    .h3_Parabens {
+        margin-bottom: 12px;
+        
+        font-size: 2.09rem;
+    }
+
+    .container_num_secreto {
+        height: 174px;
+        width: 174px;
+    }
+
+    .num_secreto_destacado {
+        font-size: 5.12rem;
+        letter-spacing: 6px;
+    }
+
+    .msg_num_tentativas {
+        font-size: 2.09rem;
+    }
+
+    #placar {
+        height: 122px;
+        width: 122px;
+    }
+
+    #mostrar_placar,
+    #proximo_jogador {
+        width: 174px;
+
+        font-size: 2.09rem;
+    }
+
+    .placar_nome_jogador {
+        font-size: 2.09rem;
+    }
 }
 
 
@@ -670,7 +756,93 @@ h1, h2, h3, h4, p {
 
 
 @media (max-width: 820px) {
-    
+    #container_principal {
+        width: 701px;
+    }
+
+    #interface {
+        width: 701px;
+    }
+
+    .titulo_principal {
+        font-size: 4.17rem;
+        letter-spacing: 6px;
+
+        -webkit-text-stroke: 3px #0046c9;
+    }
+
+    .input_nome_jogador {
+        width: 491px;
+    }
+
+    #titulo_advinhe_meu span {
+        font-size: 2.09rem;
+
+        position: relative;
+        right: 13px;
+
+        -webkit-text-stroke: 2px #0046c9;
+    }
+
+    #titulo_numero {
+        position: relative;
+        left: 133px;
+    }
+
+    .por_OtavioCarvalho {
+        font-size: 1.39rem;
+        
+        position: relative;
+        left: 32px;
+    }
+
+    .h3_Nome_Jogador {
+        font-size: 2.09rem;
+    }
+
+    .mensagem_principal {
+        font-size: 2.09rem;
+    }
+
+    .botao_confirmar {
+        font-size: 2.09rem;
+    }
+
+    .h3_Parabens {
+        margin-bottom: 12px;
+        
+        font-size: 2.09rem;
+    }
+
+    .container_num_secreto {
+        height: 174px;
+        width: 174px;
+    }
+
+    .num_secreto_destacado {
+        font-size: 5.12rem;
+        letter-spacing: 6px;
+    }
+
+    .msg_num_tentativas {
+        font-size: 2.09rem;
+    }
+
+    #placar {
+        height: 122px;
+        width: 122px;
+    }
+
+    #mostrar_placar,
+    #proximo_jogador {
+        width: 174px;
+
+        font-size: 2.09rem;
+    }
+
+    .placar_nome_jogador {
+        font-size: 2.09rem;
+    }
 }
 
 
@@ -685,20 +857,98 @@ h1, h2, h3, h4, p {
 
 
 @media (max-width: 700px) {
-    
-}
+    #container_principal {
+        width: 321px;
 
+        margin-top: 40px;
+    }
 
+    #interface {
+        width: 321px;
+    }
 
+    #titulo_principal {
+        margin-bottom: 60px;
+    }
 
+    .titulo_principal {
+        font-size: 4rem;
+        letter-spacing: 6px;
 
+        -webkit-text-stroke: 3px #0046c9;
+    }
 
+    .input_nome_jogador {
+        width: 281px;
+    }
 
+    #titulo_advinhe_meu span {
+        font-size: 2rem;
 
+        position: relative;
+        right: 13px;
 
+        -webkit-text-stroke: 2px #0046c9;
+    }
 
+    #titulo_numero {
+        position: relative;
+        left: 130px;
+    }
 
+    .por_OtavioCarvalho {
+        font-size: 1.33rem;
+        
+        position: relative;
+        left: 32px;
+    }
 
-@media (max-width: 320px) {
-    
+    .h3_Nome_Jogador {
+        font-size: 2rem;
+    }
+
+    .mensagem_principal {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .botao_confirmar {
+        font-size: 2rem;
+    }
+
+    .h3_Parabens {
+        margin-bottom: 12px;
+        
+        font-size: 2rem;
+    }
+
+    .container_num_secreto {
+        height: 174px;
+        width: 174px;
+    }
+
+    .num_secreto_destacado {
+        font-size: 4rem;
+        letter-spacing: 6px;
+    }
+
+    .msg_num_tentativas {
+        font-size: 2rem;
+    }
+
+    #placar {
+        height: 122px;
+        width: 122px;
+    }
+
+    #mostrar_placar,
+    #proximo_jogador {
+        width: 174px;
+
+        font-size: 2rem;
+    }
+
+    .placar_nome_jogador {
+        font-size: 2rem;
+    }
 }
