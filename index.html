@@ -3,20 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Advinhe Meu Número</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Erica+One&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Basic&display=swap');
+    </style>
+
     <link rel="stylesheet" href="/menuprincipal/style.css">
 </head>
 <body>
-    <h1 class="titulo_principal">Advinhe Meu</h1>
-    <h1 class="titulo_principal">Número</h1>
-    <h2>por Otavio Carvalho</h2>
-    <div id="modo_de_jogo">
-        <a href="./vsJogador/vsJogador.html" target="_self">
-            <button id="vsJogador">vsJogador</button>
-        </a>
-        <a href="#" target="_self">
-            <button id="vsComputador">vsComputador</button>
-        </a>
+    <div id="container_principal">
+        <div id="titulo_principal">
+            <h1 id="titulo_advinhe_meu" class="titulo_principal">Advinhe <span>Meu</span></h1>
+            <h1 id="titulo_numero" class="titulo_principal">Número</h1>
+            <h2 class="por_OtavioCarvalho">por Otavio Carvalho</h2>
+        </div>
+
+        <div id="modo_de_jogo">
+            <a href="./vsJogador/vsJogador.html" target="_self">
+                <button id="vsJogador">vs Jogador</button>
+            </a>
+            <a href="#" target="_self">
+                <button id="vsComputador">vs Computador</button>
+            </a>
+        </div>
     </div>
 </body>
 </html>
